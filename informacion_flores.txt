@@ -1,0 +1,21 @@
+
+ESPECIE: IRIS SETOSA
+La Iris Setosa es una de las tres especies incluidas en el conjunto de datos Iris. Se caracteriza por presentar pétalos pequeños. En el conjunto de datos utilizado por FloraIA, sus medidas permiten diferenciarla de las
+otras especies.
+
+ESPECIE: VERSICOLOR
+La Iris Versicolor es una especie incluida en el conjunto de datos Iris. Sus características físicas presentan medidas intermedias en comparación con Setosa y Virginica. Puede presentar similitudes con Virginica.
+
+ESPECIE: VIRGINICA
+La Iris Virginica es una de las tres especies del conjunto de datos Iris. Presenta generalmente pétalos y sépalos de mayores dimensiones dentro del conjunto de datos utilizado.
+
+INFORMACION GENERAL DEL CONJJUNTO IRIS
+El conjunto de datos Iris contiene mediciones de tres especies de flores: Setosa, Versicolor y Virginica.
+
+Cada registro contiene cuatro características:
+longitud del sépalo, ancho del sépalo,
+longitud del pétalo y ancho del pétalo.
+
+El objetivo de FloraIA es utilizar estas cuatro medidas para identificar la especie mediante un modelo de Machine Learning.
+
+El sistema utiliza Random Forest para realizar las predicciones y un sistema RAG para recuperar información relacionada con las preguntas de los usuarios.
